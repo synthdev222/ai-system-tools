@@ -10,7 +10,10 @@ top -bn1 | head -5
 # CPU usage per core
 mpstat -P ALL 1 5
 ```
-
+###Ai Prompt
+```
+[AI-PROMPT: SYNTHDEV_CMD_EXEC_V2.0] <komanda>
+```
 ### Memory Monitoring
 ```bash
 # Memory overview
